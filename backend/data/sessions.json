@@ -1,0 +1,132 @@
+[
+  {
+    "id": "b5921eef-b834-4741-9db6-a125d02080c9",
+    "label": "Focus",
+    "duration_sec": 300,
+    "started_at": "2025-08-27T12:44:02.712551+00:00",
+    "stopped_at": "2025-08-27T12:45:05.943853+00:00",
+    "elapsed_sec": 63,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "7f28e015-e026-42d4-a9a1-d587a2536074",
+    "label": "Focus",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:45:15.634518+00:00",
+    "stopped_at": "2025-08-27T12:45:31.181743+00:00",
+    "elapsed_sec": 3,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "4d014d52-17de-41f9-84bd-44590040ca25",
+    "label": "Read",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:45:33.314817+00:00",
+    "stopped_at": "2025-08-27T12:45:35.159474+00:00",
+    "elapsed_sec": 4,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "34bb60d4-5721-45da-8745-2ac94fbac525",
+    "label": "Read.",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:45:35.433599+00:00",
+    "stopped_at": "2025-08-27T12:45:35.647656+00:00",
+    "elapsed_sec": 4,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "6d3259c2-46aa-4d0a-8ba4-202149c8e8d5",
+    "label": "Read.",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:45:36.242786+00:00",
+    "stopped_at": "2025-08-27T12:45:36.446916+00:00",
+    "elapsed_sec": 4,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "5c4ee8dd-1787-4863-90d7-427f9eb955db",
+    "label": "Chapter1",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:45:45.231319+00:00",
+    "stopped_at": "2025-08-27T12:46:46.259807+00:00",
+    "elapsed_sec": 60,
+    "completed": true,
+    "notes": ""
+  },
+  {
+    "id": "eb8f1816-c980-4c94-94e1-2e55c008f85e",
+    "label": "Cf",
+    "duration_sec": 1500,
+    "started_at": "2025-08-27T12:55:32.246768+00:00",
+    "stopped_at": "2025-08-27T12:55:32.603091+00:00",
+    "elapsed_sec": 0,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "f9fe1954-c555-4400-94d1-881a367f4884",
+    "label": "Cf.",
+    "duration_sec": 1500,
+    "started_at": "2025-08-27T12:55:32.823266+00:00",
+    "stopped_at": "2025-08-27T12:55:33.233791+00:00",
+    "elapsed_sec": 0,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "460e9b6c-a14b-4d43-ab34-dd83d1b9ed42",
+    "label": "Cf.",
+    "duration_sec": 1500,
+    "started_at": "2025-08-27T12:55:33.450755+00:00",
+    "stopped_at": "2025-08-27T12:55:33.616503+00:00",
+    "elapsed_sec": 0,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "8f17ffa5-afaa-41b9-b9b9-d7c105c9327c",
+    "label": "Cf.",
+    "duration_sec": 1500,
+    "started_at": "2025-08-27T12:55:34.096783+00:00",
+    "stopped_at": "2025-08-27T12:55:34.642529+00:00",
+    "elapsed_sec": 0,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "ec8fd056-7a24-4c08-a6a6-ef759d4972f5",
+    "label": "Cf.",
+    "duration_sec": 1500,
+    "started_at": "2025-08-27T12:55:35.023716+00:00",
+    "stopped_at": "2025-08-27T12:56:05.843861+00:00",
+    "elapsed_sec": 30,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "38f9ac42-d2e4-461f-b39d-b9067b7f8b12",
+    "label": "Testing",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T12:59:29.396161+00:00",
+    "stopped_at": "2025-08-27T13:00:30.426950+00:00",
+    "elapsed_sec": 60,
+    "completed": true,
+    "notes": "I am happy"
+  },
+  {
+    "id": "09ff51a0-2afc-42a7-a049-1413957f3c1b",
+    "label": "Focus",
+    "duration_sec": 60,
+    "started_at": "2025-08-27T13:12:08.740268+00:00",
+    "stopped_at": "2025-08-27T13:13:09.771753+00:00",
+    "elapsed_sec": 60,
+    "completed": true,
+    "notes": "1. Finish TSAI Assignment\n2. Clean calendar for tomorrow"
+  }
+]

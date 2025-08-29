@@ -1,0 +1,12 @@
+{
+  "presetMinutes": [
+    5,
+    10,
+    15,
+    25
+  ],
+  "tickSound": true,
+  "endBell": true,
+  "autoBreakPrompt": true,
+  "theme": "calm"
+}

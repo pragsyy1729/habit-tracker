@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gentle Focus Timer</title>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Gentle Focus Timer</h1>
+  <p class="subtitle">Low-friction timer with big, friendly controls.</p>
+    </header>
+
+
+    <main class="main-grid">
+      <section class="timer-card" aria-live="polite">
+        <div id="time-remaining" class="time-display">25:00</div>
+        <div class="progress-wrap" aria-hidden="true">
+          <div id="progress" class="progress"></div>
+        </div>
+
+        <div class="presets">
+          <button class="chip" data-min="5">5m</button>
+          <button class="chip" data-min="10">10m</button>
+          <button class="chip" data-min="15">15m</button>
+          <button class="chip" data-min="25">25m</button>
+          <label class="chip custom">
+            <input id="customMin" type="number" min="1" max="240" placeholder="Custom (min)" aria-label="Custom minutes"/>
+          </label>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" class="primary">Start</button>
+          <button id="pauseBtn" class="secondary" disabled>Pause</button>
+          <button id="resetBtn" class="ghost" disabled>Reset</button>
+        </div>
+
+        <div class="label-row">
+          <input id="labelInput" type="text" maxlength="80" placeholder="Optional label (e.g., 'Read Chapter 1')" aria-label="Session label" autocomplete="off"/>
+        </div>
+
+        <div class="notes-tab-row">
+          <button id="showNotesTab" class="ghost" type="button">Notes</button>
+        </div>
+        <div id="notesTab" class="notes-tab" style="display:none;">
+          <textarea id="notesInput" maxlength="500" placeholder="Jot down notes or distractions here..." aria-label="Session notes"></textarea>
+          <button id="closeNotesTab" class="ghost" type="button">Close</button>
+        </div>
+
+        <div class="affirmation" id="affirmation">You’ve got this. One small step is enough.</div>
+
+        <details class="prefs">
+          <summary>Preferences</summary>
+          <label><input id="tickSound" type="checkbox" checked/> Soft tick</label>
+          <label><input id="endBell" type="checkbox" checked/> End bell</label>
+          <label><input id="autoBreakPrompt" type="checkbox" checked/> Break prompt after completion</label>
+          <div class="row note">Your preferences save locally and to the backend.</div>
+        </details>
+      </section>
+      <div class="side-col">
+        <section class="history-card">
+          <h2>Timer History</h2>
+          <ul id="historyList" class="history"></ul>
+        </section>
+        <section class="notes-history-card">
+          <h2>Notes History</h2>
+          <ul id="notesHistoryList" class="notes-history"></ul>
+        </section>
+      </div>
+    </main>
+
+  <!-- footer removed -->
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
