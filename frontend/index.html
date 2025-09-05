@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Gentle Focus Timer</title>
-  <link rel="stylesheet" href="./style.css"/>
+  <link rel="stylesheet" href="./style.css?v=1"/>
 </head>
 <body>
   <div class="app">
@@ -58,6 +58,24 @@
           <label><input id="autoBreakPrompt" type="checkbox" checked/> Break prompt after completion</label>
           <div class="row note">Your preferences save locally and to the backend.</div>
         </details>
+        <!-- Gemini Tools (attached inside timer card) -->
+        <section class="gemini-tools-card">
+          <h2>Gemini Tools</h2>
+          <div class="gemini-tool-block">
+            <label for="distractionInput">Log a Distraction:</label>
+            <input id="distractionInput" type="text" maxlength="80" placeholder="e.g. Instagram, WhatsApp" />
+            <button id="distractionMonsterBtn" class="primary">Get Monster Strategy</button>
+            <div id="distractionMonsterResult" class="gemini-result"></div>
+          </div>
+          <div class="gemini-tool-block">
+            <button id="weatherReportBtn" class="secondary">Focus Weather Report</button>
+            <div id="weatherReportResult" class="gemini-result"></div>
+          </div>
+          <div class="gemini-tool-block">
+            <button id="habitLoopBtn" class="secondary">Suggest Habit Loop</button>
+            <div id="habitLoopResult" class="gemini-result"></div>
+          </div>
+        </section>
       </section>
       <div class="side-col">
         <section class="history-card">
@@ -68,6 +86,7 @@
           <h2>Notes History</h2>
           <ul id="notesHistoryList" class="notes-history"></ul>
         </section>
+        <!-- Gemini tools moved into the timer card (so they appear under the main timer) -->
       </div>
     </main>
 

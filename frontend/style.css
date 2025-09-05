@@ -1,163 +1,68 @@
-/* Layout for timer and notes history side by side, below history */
-.timer-notes-row {
-  display: flex;
-  flex-direction: row;
-  gap: 16px;
-  width: 100%;
+/* Improved CSS: better layout, scrolling behavior, and responsiveness */
+
+/* Gemini Tools Card */
+.gemini-tools-card {
+  background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01));
+  border: 1px solid rgba(56,189,248,.12);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: var(--shadow);
   margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
-.timer-card-col {
-  flex: 2 1 0;
+.gemini-tools-card h2 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 18px;
 }
+.gemini-tool-block { display: flex; flex-direction: column; gap: 8px; }
+.gemini-result {
+  background: rgba(56,189,248,0.06);
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: var(--text);
+  font-size: 14px;
+  min-height: 28px;
+}
+
+/* Notes/history layout tweaks */
 .notes-history-card {
-  flex: 1 1 0;
   background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
   border: 1px solid rgba(255,255,255,.06);
   border-radius: 20px;
-  padding: 20px;
+  padding: 16px;
   box-shadow: var(--shadow);
-  max-height: 340px;
   display: flex;
   flex-direction: column;
 }
-.notes-history-card h2 {
-  margin-top: 0;
-}
+.notes-history-card h2 { margin: 0 0 6px 0; }
 .notes-history {
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: 6px 0 0 0;
   display: grid;
   gap: 8px;
   overflow-y: auto;
   min-height: 0;
-  max-height: 220px;
+  max-height: 260px;
 }
 .notes-history li {
-  background: rgba(255,255,255,.04);
-  border: 1px solid rgba(255,255,255,.08);
-  padding: 10px 14px;
-  border-radius: 12px;
-  color: var(--muted);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.notes-history .label {
-  font-size: 15px;
-  color: var(--text);
-  font-weight: 500;
-}
-.notes-history .date {
-  font-size: 12px;
-  color: var(--muted);
-}
-.notes-history .notes {
-  font-size: 14px;
-  color: var(--muted);
-  margin-top: 2px;
-  white-space: pre-wrap;
-}
-@media (max-width: 900px) {
-  .timer-notes-row {
-    flex-direction: column;
-  }
-}
-/* Layout for notes history beside timer, below history */
-.below-history-wrap {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-}
-.main-timer-notes-row {
-  display: flex;
-  flex-direction: row;
-  gap: 16px;
-  width: 100%;
-}
-.timer-card-side {
-  flex: 2 1 0;
-}
-.notes-history-card {
-  flex: 1 1 0;
-  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+  background: rgba(255,255,255,.08);
   border: 1px solid rgba(255,255,255,.06);
-  border-radius: 20px;
-  padding: 20px;
-  box-shadow: var(--shadow);
-  margin-bottom: 10px;
-  max-height: 260px;
-  display: flex;
-  flex-direction: column;
-}
-.notes-history-card h2 {
-  margin-top: 0;
-}
-.notes-history {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 8px;
-  overflow-y: auto;
-  min-height: 0;
-  max-height: 180px;
-}
-.notes-history li {
-  background: rgba(255,255,255,.04);
-  border: 1px solid rgba(255,255,255,.08);
   padding: 10px 14px;
-  border-radius: 12px;
-  color: var(--muted);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.notes-history .label {
-  font-size: 15px;
+  border-radius: 10px;
   color: var(--text);
-  font-weight: 500;
 }
-.notes-history .date {
-  font-size: 12px;
-  color: var(--muted);
-}
-.notes-history .notes {
-  font-size: 14px;
-  color: var(--muted);
-  margin-top: 2px;
-  white-space: pre-wrap;
-}
+.notes-history .label { font-size: 15px; color: var(--text); font-weight: 600; }
+.notes-history .date { font-size: 12px; color: var(--muted); }
+.notes-history .notes { font-size: 14px; color: var(--text); white-space: pre-wrap; }
+
 @media (max-width: 900px) {
-  .main-timer-notes-row {
-    flex-direction: column;
-  }
+  .notes-history { max-height: 180px; }
 }
-/* History/Notes stacked layout */
-.history-card, .notes-history-card {
-  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
-  border: 1px solid rgba(255,255,255,.06);
-  border-radius: 20px;
-  padding: 20px;
-  box-shadow: var(--shadow);
-  margin-bottom: 10px;
-  max-height: 260px;
-  display: flex;
-  flex-direction: column;
-}
-.history-card h2, .notes-history-card h2 {
-  margin-top: 0;
-}
-.history, .notes-history {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 8px;
-  overflow-y: auto;
-  min-height: 0;
-  max-height: 180px;
-}
+
 * { box-sizing: border-box; }
 :root{
   --bg: #0f172a;         /* slate-900 */
@@ -169,54 +74,31 @@
   --danger: #ef4444;
   --shadow: 0 10px 30px rgba(0,0,0,.35);
 }
-html, body { height:100%; }
 body{
   margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
   background: radial-gradient(1200px 600px at 50% -200px, rgba(56,189,248,0.08), transparent), var(--bg);
-  color: var(--text); display:flex; align-items:center; justify-content:center; padding:24px;
+  color: var(--text); padding:24px; padding-top: 74px;
 }
-.app{ width: min(920px, 95vw); }
+.app{ width: 100%; min-height: 100vh; }
 header{ text-align:center; margin-bottom: 16px; }
 h1{ margin:0 0 6px 0; font-size: clamp(28px, 4vw, 40px); letter-spacing: .5px; }
 .subtitle{ color: var(--muted); margin:0; }
 
-
 .main-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
+  display: flex;
+  flex-direction: row;
   gap: 24px;
-  align-items: stretch;
+  align-items: flex-start;
 }
 .side-col {
+  flex: 1 1 60%;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  height: 100%;
+  gap: 18px;
 }
-.timer-card, .history-card, .notes-history-card {
-  min-width: 0;
-}
-.timer-card {
-  height: 100%;
-}
-.history-card {
-  flex: 1 1 0;
-  min-height: 0;
-}
-.notes-history-card {
-  flex: 1 1 0;
-  min-height: 0;
-}
-@media (max-width: 900px) {
-  .main-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  .side-col {
-    flex-direction: column;
-    gap: 16px;
-  }
-}
+.timer-card, .history-card, .notes-history-card, .gemini-tools-card { min-width: 0; }
+.timer-card { flex: 0 0 38%; }
+.history-card, .notes-history-card, .gemini-tools-card { flex: 1 1 auto; }
 
 .timer-card, .history-card{
   background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
@@ -255,7 +137,6 @@ button{ font-size: 18px; border-radius: 12px; padding: 12px 18px; cursor: pointe
 .secondary{ background: rgba(255,255,255,.1); color: var(--text); }
 .ghost{ background: transparent; border: 1px solid rgba(255,255,255,.2); color: var(--text); }
 
-
 .label-row{ display:flex; justify-content:center; margin-top: 10px; }
 .label-row input{ width: 100%; max-width: 520px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.03); color: var(--text); }
 
@@ -293,53 +174,29 @@ button{ font-size: 18px; border-radius: 12px; padding: 12px 18px; cursor: pointe
 .affirmation{ text-align:center; margin-top: 12px; color: var(--accent-2); font-weight: 600; }
 
 .history-card h2{ margin-top: 0; }
-.history{ list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-  .history li {
-    background: rgba(255,255,255,.04);
-    border: 1px solid rgba(255,255,255,.08);
-    padding: 12px 16px; border-radius: 12px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    grid-template-rows: auto auto;
-    gap: 2px 12px;
-    align-items: center;
-    color: var(--muted);
-    margin-bottom: 2px;
-  }
-  .history li .label {
-    grid-column: 1; grid-row: 1;
-    font-size: 17px;
-    color: var(--text);
-    font-weight: 500;
-    margin-bottom: 2px;
-  }
-  .history li .tag {
-    grid-column: 2; grid-row: 1;
-    font-size: 13px;
-    opacity: .85;
-    padding: 3px 10px;
-    border-radius: 999px;
-    border: 1px solid rgba(255,255,255,.12);
-    background: rgba(56,189,248,0.08);
-    color: var(--accent);
-    margin-left: 0;
-    margin-bottom: 2px;
-  }
-  .history li .date {
-    grid-column: 1; grid-row: 2;
-    font-size: 12px;
-    color: var(--muted);
-    margin-top: 0;
-    margin-bottom: 0;
-  }
-  .history li .notes {
-    display: block;
-    font-size: 14px;
-    color: var(--muted);
-    margin-top: 2px;
-    white-space: pre-wrap;
-  }
+.history{ list-style: none; padding: 0; margin: 0; display: block; min-height: 0; max-height: 320px; overflow-y: auto; }
+.history li {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.06);
+  padding: 12px 16px; border-radius: 12px;
+  display: block;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.history li .label { font-size: 16px; color: var(--text); font-weight: 600; margin-bottom: 2px; }
+.history li .tag { font-size: 13px; opacity: .85; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); background: rgba(56,189,248,0.08); color: var(--accent); margin-left: 0; margin-bottom: 2px; }
+.history li .date { font-size: 12px; color: var(--muted); margin-top: 0; margin-bottom: 0; }
+.history li .notes { display: block; font-size: 14px; color: var(--text); margin-top: 2px; white-space: pre-wrap; }
 
-/* ...existing code... (moved to .history-notes-wrap above) ... */
 footer{ text-align:center; margin-top: 10px; color: var(--muted); }
+
 kbd{ padding: 2px 6px; border-radius: 6px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); }
+
+/* Prefer native scrollbars; keep them minimal on webkit */
+::-webkit-scrollbar { height: 8px; width: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.06); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* keep non-webkit behavior sane */
+* { scrollbar-width: auto; }
+

@@ -1,5 +1,5 @@
 (() => {
-  const API_BASE = "http://127.0.0.1:5001";
+  const API_BASE = "http://127.0.0.1:5005";
   const els = {
     time: document.getElementById("time-remaining"),
     progress: document.getElementById("progress"),
@@ -19,6 +19,82 @@
     autoBreakPrompt: document.getElementById("autoBreakPrompt"),
     affirmation: document.getElementById("affirmation"),
   };
+
+  // Gemini API integrations
+  const distractionInput = document.getElementById("distractionInput");
+  const distractionMonsterBtn = document.getElementById("distractionMonsterBtn");
+  const distractionMonsterResult = document.getElementById("distractionMonsterResult");
+  const weatherReportBtn = document.getElementById("weatherReportBtn");
+  const weatherReportResult = document.getElementById("weatherReportResult");
+  const habitLoopBtn = document.getElementById("habitLoopBtn");
+  const habitLoopResult = document.getElementById("habitLoopResult");
+
+  if (distractionMonsterBtn) {
+    distractionMonsterBtn.onclick = async () => {
+      const distraction = distractionInput.value.trim();
+      if (!distraction) {
+        distractionMonsterResult.textContent = "Please enter a distraction.";
+        return;
+      }
+      distractionMonsterResult.textContent = "Thinking...";
+      try {
+        const res = await fetch(`${API_BASE}/api/gemini/distraction`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ distraction })
+        });
+        const data = await res.json();
+        distractionMonsterResult.textContent = data.monster || "No result.";
+      } catch (error) {
+        console.error("Gemini API error:", error);
+        distractionMonsterResult.textContent = "Error contacting Gemini API.";
+      }
+    };
+  }
+
+  if (weatherReportBtn) {
+    weatherReportBtn.onclick = async () => {
+      weatherReportResult.textContent = "Thinking...";
+      try {
+        // Get recent sessions
+        const resSessions = await fetch(`${API_BASE}/api/sessions`);
+        const sessions = await resSessions.json();
+        const res = await fetch(`${API_BASE}/api/gemini/weather`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ sessions: sessions.slice(-10) })
+        });
+        const data = await res.json();
+        weatherReportResult.textContent = data.weather || "No result.";
+      } catch (error) {
+        console.error("Gemini API error:", error);
+        weatherReportResult.textContent = "Error contacting Gemini API.";
+      }
+    };
+  }
+
+  if (habitLoopBtn) {
+    habitLoopBtn.onclick = async () => {
+      habitLoopResult.textContent = "Thinking...";
+      try {
+        // Get recent sessions and notes
+        const resSessions = await fetch(`${API_BASE}/api/sessions`);
+        const sessions = await resSessions.json();
+        // Use all notes from last 10 sessions
+        const notes = sessions.slice(-10).map(s => s.notes).filter(Boolean).join("\n");
+        const res = await fetch(`${API_BASE}/api/gemini/habitloop`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ notes, sessions: sessions.slice(-10) })
+        });
+        const data = await res.json();
+        habitLoopResult.textContent = data.habit_loop || "No result.";
+      } catch (error) {
+        console.error("Gemini API error:", error);
+        habitLoopResult.textContent = "Error contacting Gemini API.";
+      }
+    };
+  }
 
   let durationSec = 25 * 60;
   let remainingSec = durationSec;
@@ -99,8 +175,13 @@
 
   async function loadHistory() {
     try {
+      console.log("Loading history from:", `${API_BASE}/api/sessions`);
       const res = await fetch(`${API_BASE}/api/sessions`);
+      console.log("Fetch response status:", res.status);
       const list = await res.json();
+      console.log("Loaded sessions:", list.length);
+      console.log("historyList element:", els.historyList);
+      console.log("notesHistoryList element:", document.getElementById("notesHistoryList"));
       els.historyList.innerHTML = "";
       els.notesHistoryList = document.getElementById("notesHistoryList");
       if (els.notesHistoryList) els.notesHistoryList.innerHTML = "";
@@ -125,6 +206,7 @@
         }
         els.historyList.appendChild(li);
       });
+      console.log("Appended to historyList, children count:", els.historyList.children.length);
       // Notes history: show only sessions with notes
       if (els.notesHistoryList) {
         list.slice(-20).reverse().forEach(s => {
@@ -148,8 +230,11 @@
             els.notesHistoryList.appendChild(li);
           }
         });
+        console.log("Appended to notesHistoryList, children count:", els.notesHistoryList.children.length);
       }
+      console.log("History loaded successfully");
     } catch (e) {
+      console.error("Failed to load history:", e);
       console.warn("Failed to load history", e);
     }
   }

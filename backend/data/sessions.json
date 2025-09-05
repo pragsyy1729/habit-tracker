@@ -128,5 +128,195 @@
     "elapsed_sec": 60,
     "completed": true,
     "notes": "1. Finish TSAI Assignment\n2. Clean calendar for tomorrow"
+  },
+  {
+    "id": "sample-001",
+    "label": "Deep Work Session",
+    "duration_sec": 1500,
+    "started_at": "2025-09-01T09:00:00.000000+00:00",
+    "stopped_at": "2025-09-01T09:25:00.000000+00:00",
+    "elapsed_sec": 1500,
+    "completed": true,
+    "notes": "Great focus session! Worked on the main project without distractions. Feeling productive and accomplished."
+  },
+  {
+    "id": "sample-002",
+    "label": "Morning Planning",
+    "duration_sec": 900,
+    "started_at": "2025-09-01T08:30:00.000000+00:00",
+    "stopped_at": "2025-09-01T08:45:00.000000+00:00",
+    "elapsed_sec": 900,
+    "completed": true,
+    "notes": "Planned the day ahead. Prioritized tasks and set clear goals. Mind feels organized and ready."
+  },
+  {
+    "id": "sample-003",
+    "label": "Code Review",
+    "duration_sec": 1200,
+    "started_at": "2025-09-02T14:00:00.000000+00:00",
+    "stopped_at": "2025-09-02T14:20:00.000000+00:00",
+    "elapsed_sec": 1200,
+    "completed": true,
+    "notes": "Reviewed pull requests and provided feedback. Good technical discussion with the team."
+  },
+  {
+    "id": "sample-004",
+    "label": "Learning Session",
+    "duration_sec": 1800,
+    "started_at": "2025-09-02T16:00:00.000000+00:00",
+    "stopped_at": "2025-09-02T16:30:00.000000+00:00",
+    "elapsed_sec": 1800,
+    "completed": true,
+    "notes": "Studied new framework concepts. Took detailed notes and built a small demo project. Feeling motivated to learn more."
+  },
+  {
+    "id": "sample-005",
+    "label": "Debugging",
+    "duration_sec": 600,
+    "started_at": "2025-09-03T10:00:00.000000+00:00",
+    "stopped_at": "2025-09-03T10:10:00.000000+00:00",
+    "elapsed_sec": 600,
+    "completed": true,
+    "notes": "Fixed a critical bug in the authentication system. Took longer than expected but finally resolved it."
+  },
+  {
+    "id": "sample-006",
+    "label": "Meeting Prep",
+    "duration_sec": 450,
+    "started_at": "2025-09-03T11:00:00.000000+00:00",
+    "stopped_at": "2025-09-03T11:07:30.000000+00:00",
+    "elapsed_sec": 450,
+    "completed": true,
+    "notes": "Prepared agenda and materials for the team standup. Organized thoughts and key points to discuss."
+  },
+  {
+    "id": "sample-007",
+    "label": "Creative Writing",
+    "duration_sec": 1200,
+    "started_at": "2025-09-04T19:00:00.000000+00:00",
+    "stopped_at": "2025-09-04T19:20:00.000000+00:00",
+    "elapsed_sec": 1200,
+    "completed": true,
+    "notes": "Worked on personal writing project. Words flowed well today. Feeling creative and inspired."
+  },
+  {
+    "id": "sample-008",
+    "label": "Exercise Planning",
+    "duration_sec": 300,
+    "started_at": "2025-09-04T07:00:00.000000+00:00",
+    "stopped_at": "2025-09-04T07:05:00.000000+00:00",
+    "elapsed_sec": 300,
+    "completed": true,
+    "notes": "Planned workout routine for the week. Set realistic goals and scheduled specific times."
+  },
+  {
+    "id": "sample-009",
+    "label": "Email Management",
+    "duration_sec": 600,
+    "started_at": "2025-09-05T08:00:00.000000+00:00",
+    "stopped_at": "2025-09-05T08:10:00.000000+00:00",
+    "elapsed_sec": 600,
+    "completed": true,
+    "notes": "Cleared inbox and organized emails. Responded to important messages and archived old ones."
+  },
+  {
+    "id": "sample-010",
+    "label": "Meditation",
+    "duration_sec": 600,
+    "started_at": "2025-09-05T06:30:00.000000+00:00",
+    "stopped_at": "2025-09-05T06:40:00.000000+00:00",
+    "elapsed_sec": 600,
+    "completed": true,
+    "notes": "Morning meditation session. Focused on breathing and mindfulness. Started the day with clarity and calm."
+  },
+  {
+    "id": "sample-011",
+    "label": "Research",
+    "duration_sec": 900,
+    "started_at": "2025-09-05T15:00:00.000000+00:00",
+    "stopped_at": "2025-09-05T15:15:00.000000+00:00",
+    "elapsed_sec": 900,
+    "completed": true,
+    "notes": "Researched new tools and technologies. Found some interesting solutions that could improve our workflow."
+  },
+  {
+    "id": "sample-012",
+    "label": "Quick Focus",
+    "duration_sec": 300,
+    "started_at": "2025-09-05T11:30:00.000000+00:00",
+    "stopped_at": "2025-09-05T11:35:00.000000+00:00",
+    "elapsed_sec": 300,
+    "completed": true,
+    "notes": "Short but focused session on a specific task. Got it done efficiently without distractions."
+  },
+  {
+    "id": "sample-013",
+    "label": "Problem Solving",
+    "duration_sec": 1800,
+    "started_at": "2025-09-04T13:00:00.000000+00:00",
+    "stopped_at": "2025-09-04T13:30:00.000000+00:00",
+    "elapsed_sec": 1800,
+    "completed": true,
+    "notes": "Worked through a complex technical problem. Broke it down step by step and found a elegant solution."
+  },
+  {
+    "id": "sample-014",
+    "label": "Documentation",
+    "duration_sec": 1200,
+    "started_at": "2025-09-03T17:00:00.000000+00:00",
+    "stopped_at": "2025-09-03T17:20:00.000000+00:00",
+    "elapsed_sec": 1200,
+    "completed": true,
+    "notes": "Updated project documentation. Added clear examples and improved readability for the team."
+  },
+  {
+    "id": "sample-015",
+    "label": "Brainstorming",
+    "duration_sec": 900,
+    "started_at": "2025-09-02T10:00:00.000000+00:00",
+    "stopped_at": "2025-09-02T10:15:00.000000+00:00",
+    "elapsed_sec": 900,
+    "completed": true,
+    "notes": "Brainstormed new feature ideas. Came up with several innovative concepts that could enhance the product."
+  },
+  {
+    "id": "8f623315-6316-4967-a4cc-7ff0f01ca2fd",
+    "label": "Focus",
+    "duration_sec": 1500,
+    "started_at": "2025-09-05T14:08:49.450295+00:00",
+    "stopped_at": "2025-09-05T14:08:54.730515+00:00",
+    "elapsed_sec": 5,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "2c76b2ae-2ff8-433f-ac0f-6a1dd1bc57f5",
+    "label": "Focus",
+    "duration_sec": 1500,
+    "started_at": "2025-09-05T14:08:55.781686+00:00",
+    "stopped_at": "2025-09-05T14:08:57.246973+00:00",
+    "elapsed_sec": 6,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "5988766e-35fe-481f-947e-7e49c7826b56",
+    "label": "Focus",
+    "duration_sec": 60,
+    "started_at": "2025-09-05T14:32:42.438332+00:00",
+    "stopped_at": "2025-09-05T14:33:35.083202+00:00",
+    "elapsed_sec": 21,
+    "completed": false,
+    "notes": ""
+  },
+  {
+    "id": "71407513-45ea-4d14-adc9-f606dd214fc0",
+    "label": "Complete TSAI Assignment",
+    "duration_sec": 60,
+    "started_at": "2025-09-05T14:33:54.784619+00:00",
+    "stopped_at": "2025-09-05T14:35:05.803713+00:00",
+    "elapsed_sec": 60,
+    "completed": true,
+    "notes": "Comp"
   }
 ]
